@@ -1,0 +1,4 @@
+src/ui.html linguist-documentation
+* linguist-vendored
+*.rs linguist-vendored=false
+*.sh linguist-vendored=false
